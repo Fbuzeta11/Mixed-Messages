@@ -1,0 +1,10 @@
+{
+  "name": "message-generator",
+  "version": "1.0.0",
+  "description": "A randomized fortune/inspirational message generator built with JavaScript.",
+  "main": "messageGenerator.js",
+  "scripts": {
+    "start": "node messageGenerator.js"
+  },
+  "license": "MIT"
+}
